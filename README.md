@@ -12,8 +12,8 @@
             <br>
               <p align="center"> <i><b> Ran/Reliq </b> </i> 
                <img src="https://64.media.tumblr.com/aa4536901aa184b39d53a42f10968cc7/756bfdb7bd81d3f0-9a/s75x75_c1/7aea6bcc4976d7e84364567a2cfa07cb5fae2750.gifv">
-               20  ☆ Taken <3
-              <p align="center"><i> OSDD1b System in recovery </i></p>
+               21  ☆ Taken <3
+              <p align="center"><i> AutiAdhd OSDD1b System </i></p>
             <br>
       </section>
     <br>
@@ -21,7 +21,7 @@
              <h2 align="right">
                 BYF + DNI </h2>
                    <br>
-        <p><i> Hi if you see me! I am rarley online nowadays as I'm mainly focusing on school and have a proper life outside of the screen. I do enjoy meeting and talking to people so feel free to whisper! :) </i></p>
+        <p><i> We love meeting and talking to people so feel free to whisper!!! :) </i></p>
         <p> <b> DO NOT interact if you're below 16, fit in the usual DNI critera, support Drm team + LVJY </b> </p>
        </section2>
    <br>
